@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limbfall</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23ffcf4a'/></svg>">
+<style>html,body{color:#fff;background:#1c1630;height:100%;margin:0;font-family:system-ui,sans-serif;overflow:hidden}canvas{display:block}#menu{background:#140e288c;justify-content:center;align-items:center;display:flex;position:fixed;inset:0}#menu[hidden]{display:none}form{background:#241c42;border:3px solid #ffcf4a;border-radius:18px;width:min(440px,92vw);max-height:94vh;padding:20px 26px;overflow:auto}h1{color:#ffcf4a;text-align:center;letter-spacing:3px;margin:0 0 10px;font-size:42px}label{margin:8px 0;font-weight:600;display:block}input{box-sizing:border-box;border:0;border-radius:8px;width:100%;margin-top:4px;padding:10px;font-size:18px}button{color:#fff;cursor:pointer;background:#4a3f77;border:0;border-radius:10px;width:100%;margin-top:8px;padding:13px;font-size:18px;font-weight:700}button.go{background:#2f9e6b}button:focus-visible,input:focus-visible{outline:3px solid #9ee7ff}p{opacity:.85;font-size:13px;line-height:1.5}</style>
+  <script type="module" crossorigin src="./assets/index-D-k6_jqz.js"></script>
+</head>
+<body>
+<div id="menu">
+  <form onsubmit="return false">
+    <h1>LIMBFALL</h1>
+    <label>Your name<input id="name" maxlength="12" autocomplete="off"></label>
+    <label>Room code (blank = practice alone)<input id="room" maxlength="8" autocomplete="off" placeholder="e.g. PUBLIC or FRIEND1"></label>
+    <label style="display:flex;gap:8px;align-items:center"><input id="mic" type="checkbox" style="width:auto;margin:0"> Voice chat (uses your microphone)</label>
+    <button id="vr" class="go" hidden>Enter VR</button>
+    <button id="desk">Play on this screen</button>
+    <p><b>VR:</b> left stick move, right stick snap turn, A jump. Swing to cut. B / Y switch weapon. Trigger shoots or (let go mid-swing) throws. Grip picks up limbs and rack weapons. X opens the menu board.<br>
+    <b>Desktop:</b> WASD move, mouse look, Space jump, Q/E snap turn, left/right click swing, 1-7 or wheel pick weapon, G throw, F grab a limb, M menu board.</p>
+  </form>
+</div>
+</body>
+</html>
